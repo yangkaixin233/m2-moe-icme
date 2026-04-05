@@ -8,9 +8,8 @@ from geoopt import ManifoldParameter
 from backbone import GCN, GAT, GraphSAGE
 import geoopt
 from torch_geometric.nn import MessagePassing
-from torch_geometric.utils import add_self_loops, degree, to_scipy_sparse_matrix
+from torch_geometric.utils import add_self_loops, degree
 from torch_geometric.nn import GCNConv, GATConv, SAGEConv, global_mean_pool
-from torch_geometric.nn.inits import zeros
 import networkx as nx
 import pickle, os
 

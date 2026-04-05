@@ -58,19 +58,7 @@ The full implementation of M²-MoE (including the Geometry MoE, Architecture MoE
 
 ## Usage
 
-```bash
-# Train on YelpChi
-python train.py --dataset yelp --epochs 200 --patience 50
-
-# Train on Amazon
-python train.py --dataset amazon --epochs 200 --patience 50
-
-# Train on T-Finance
-python train.py --dataset tfinance --epochs 200 --patience 50
-
-# Train on FDCompCN
-python train.py --dataset fdcompcn --epochs 200 --patience 50
-```
+The training script will be released together with the full model implementation. Instructions for running experiments on all four benchmarks will be provided at that time.
 
 ## Citation
 
